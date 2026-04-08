@@ -1,0 +1,65 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-bg: #000;
+  --color-display-bg: #000;
+  --color-btn-digit: #333333;
+  --color-btn-digit-hover: #4d4d4d;
+  --color-btn-operator: #ff9500;
+  --color-btn-operator-hover: #ffaa33;
+  --color-btn-operator-active-bg: #fff;
+  --color-btn-operator-active-text: #ff9500;
+  --color-btn-utility: #a5a5a5;
+  --color-btn-utility-hover: #bfbfbf;
+  --color-btn-function: #5a5a5a;
+  --color-btn-function-hover: #737373;
+  --color-text: #fff;
+  --color-text-utility: #000;
+  --color-text-expression: #888;
+  --color-error: #ff453a;
+  --radius-btn: 50%;
+  --btn-size: 72px;
+  --gap: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+  font-size: 16px;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-bg);
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 1rem;
+}
+
+/* ── Responsive: small phones (≤ 400 px) ─────────────────────────────────── */
+@media (max-width: 400px) {
+  :root {
+    /* Scale buttons so 4 columns + 3 gaps + 2 side paddings fill the viewport
+       width minus 2×8 px side padding: btn = (100vw - 16px - 5×gap) / 4      */
+    --btn-size: calc((100vw - 16px - 5 * var(--gap)) / 4);
+    --gap: 8px;
+    font-size: 14px;
+  }
+
+  .app {
+    padding: 0.5rem;
+    align-items: flex-end;
+    padding-bottom: 1.5rem;
+  }
+}

@@ -1,0 +1,35 @@
+.display {
+  padding: 0.75rem 1.25rem 1rem;
+  text-align: right;
+  min-height: 6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+
+.expression {
+  font-size: 1rem;
+  color: var(--color-text-expression);
+  min-height: 1.5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.value {
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.1;
+}
+
+.error {
+  font-size: 1.5rem;
+  color: var(--color-error);
+  line-height: 1.1;
+}
